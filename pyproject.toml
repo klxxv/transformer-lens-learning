@@ -1,0 +1,23 @@
+[project]
+name = "transformer-lens-learning"
+version = "0.1.0"
+description = "Learning project: TransformerLens - mechanistic interpretability for transformer LMs"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.5.0",
+    "transformer-lens>=2.0.0",
+    "datasets>=3.0.0",
+    "rich>=13.0.0",
+    "numpy<2.0,>=1.24",
+    "einops>=0.8.0",
+    "jupyter>=1.0",
+    "plotly>=5.0",
+    "circuitsvis>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ipython>=8.0"]
+
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
